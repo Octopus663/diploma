@@ -1,0 +1,25 @@
+target_rps,mode,stable_rps,instances,provider,monthly
+1000,fpm,85.2,17,DigitalOcean Basic Droplet 1 vCPU / 512 MB,68.0
+1000,fpm,85.2,17,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),52.19
+1000,fpm,85.2,17,Hetzner Cloud CX22 (2 vCPU / 4 GB),76.5
+1000,roadrunner,123.6,12,DigitalOcean Basic Droplet 1 vCPU / 512 MB,48.0
+1000,roadrunner,123.6,12,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),36.84
+1000,roadrunner,123.6,12,Hetzner Cloud CX22 (2 vCPU / 4 GB),54.0
+1000,swoole,138.4,11,DigitalOcean Basic Droplet 1 vCPU / 512 MB,44.0
+1000,swoole,138.4,11,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),33.77
+1000,swoole,138.4,11,Hetzner Cloud CX22 (2 vCPU / 4 GB),49.5
+1000,frankenphp,132.9,11,DigitalOcean Basic Droplet 1 vCPU / 512 MB,44.0
+1000,frankenphp,132.9,11,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),33.77
+1000,frankenphp,132.9,11,Hetzner Cloud CX22 (2 vCPU / 4 GB),49.5
+5000,fpm,85.2,84,DigitalOcean Basic Droplet 1 vCPU / 512 MB,336.0
+5000,fpm,85.2,84,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),257.88
+5000,fpm,85.2,84,Hetzner Cloud CX22 (2 vCPU / 4 GB),378.0
+5000,roadrunner,123.6,58,DigitalOcean Basic Droplet 1 vCPU / 512 MB,232.0
+5000,roadrunner,123.6,58,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),178.06
+5000,roadrunner,123.6,58,Hetzner Cloud CX22 (2 vCPU / 4 GB),261.0
+5000,swoole,138.4,52,DigitalOcean Basic Droplet 1 vCPU / 512 MB,208.0
+5000,swoole,138.4,52,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),159.64
+5000,swoole,138.4,52,Hetzner Cloud CX22 (2 vCPU / 4 GB),234.0
+5000,frankenphp,132.9,54,DigitalOcean Basic Droplet 1 vCPU / 512 MB,216.0
+5000,frankenphp,132.9,54,AWS EC2 t4g.nano (2 vCPU burst / 0.5 GB),165.78
+5000,frankenphp,132.9,54,Hetzner Cloud CX22 (2 vCPU / 4 GB),243.0
