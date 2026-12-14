@@ -121,10 +121,12 @@ curl http://localhost:8083/api/ping
 4. Обмежте ресурси WSL, щоб вони не «плавали» між прогонами. Файл `%UserProfile%\.wslconfig`:
    ```ini
    [wsl2]
-   processors=4
+   processors=6
    memory=6GB
    ```
    Після зміни виконайте `wsl --shutdown` і перезапустіть Docker Desktop.
+   Ліміти CPU контейнерів у сумі 4.5 (застосунок 1 + PostgreSQL 1 + Redis 0.5 + k6 2), тому при 4 ядрах k6
+   під великим навантаженням конкурував би із застосунком. 6 ядер дають запас.
 5. Під час вимірювань ноутбук від мережі, схема живлення «Максимальна продуктивність», важкі програми закриті.
 
 Усі команди з README виконуйте в терміналі Ubuntu (WSL) з теки проєкту.
@@ -210,8 +212,8 @@ docker compose --profile monitoring up -d
 | Redis 7 | 0.5 | 256 MB | `REDIS_CPUS`, `REDIS_MEM` |
 
 Кількість воркерів Octane: `OCTANE_WORKERS` (типово 2), перезапуск воркера після `OCTANE_MAX_REQUESTS` запитів (типово 500).
-PHP-FPM: `pm = static`, `pm.max_children = 8` у `docker/fpm/www.conf`. Остаточні значення підбираються калібрувальним
-прогоном на етапі 4 і фіксуються в `bench/config.md`.
+PHP-FPM: `pm = static`, `pm.max_children = 2` у `docker/fpm/www.conf`. Значення підібрані калібрувальним
+прогоном, результати в `bench/config.md`.
 
 Значення можна перевизначити у файлі `.env` в корені репозиторію (поруч з `docker-compose.yml`), наприклад:
 
