@@ -7,6 +7,6 @@ bench/results/*
 .vscode/
 analysis/**/__pycache__/
 analysis/results/test-*/
-analysis/figures/test-*/
-analysis/figures/cloud-sample/
+# Графіки відтворюються з CSV у analysis/results (plots.py), у git не зберігаються
+analysis/figures/
 .venv/
